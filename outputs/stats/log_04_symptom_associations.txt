@@ -1,0 +1,22 @@
+110 tests; 20 significant; symptoms: ['Cough', 'Headache', 'Runny nose', 'Myalgia', 'Fever', 'Chest pain', 'Abdominal pain', 'Sore Throat', 'Cough with sputum', 'Diarrhoea', 'Shortness of breath']
+      Virus             Symptom Odds ratio (95% CI)      q
+ SARS-CoV-2             Myalgia    1.50 (1.25–1.80) <0.001
+ SARS-CoV-2            Headache    1.26 (1.06–1.50)  0.047
+ Rhinovirus          Runny nose    1.52 (1.26–1.84) <0.001
+ Rhinovirus               Cough    1.55 (1.27–1.89) <0.001
+ Rhinovirus Shortness of breath    1.73 (1.21–2.47)  0.024
+Influenza A          Runny nose    2.75 (2.00–3.78) <0.001
+Influenza A               Fever    2.71 (1.95–3.78) <0.001
+Influenza A               Cough    2.59 (1.75–3.83) <0.001
+        RSV          Runny nose    2.15 (1.49–3.11) <0.001
+        RSV Shortness of breath    2.99 (1.71–5.25)  0.001
+        RSV               Cough    1.90 (1.25–2.90)  0.024
+        RSV   Cough with sputum    2.25 (1.30–3.88)  0.026
+        RSV               Fever    1.78 (1.19–2.65)  0.032
+Influenza B            Headache    2.75 (1.84–4.11) <0.001
+Influenza B          Runny nose    2.19 (1.48–3.24) <0.001
+Influenza B               Cough    2.00 (1.27–3.16)  0.024
+       hMPV          Runny nose    2.40 (1.45–3.98)  0.006
+       hMPV               Fever    2.14 (1.26–3.63)  0.032
+       hMPV               Cough    2.31 (1.24–4.32)  0.047
+Enterovirus          Runny nose    2.19 (1.24–3.85)  0.042

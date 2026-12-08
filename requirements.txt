@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+statsmodels
+patsy
+matplotlib
+openpyxl   # only for scripts/00_deidentify_raw_data.py

@@ -1,0 +1,29 @@
+        Virus  Detections First harmonic, q Peak month Peak:trough OR Second harmonic, p Month terms, p Best fit (AIC)
+  SARS-CoV-2†         620            <0.001   February            3.7             <0.001         <0.001    Month terms
+   Rhinovirus         490              0.75       none            1.1              0.002          0.008  Two harmonics
+  Influenza A         156            <0.001      March           62.9               0.98         <0.001    Month terms
+    Bocavirus         122            <0.001  September            5.7               0.38         <0.001   One harmonic
+          RSV         114            <0.001      March            6.7              0.014         <0.001  Two harmonics
+  Influenza B         103            <0.001       July           17.3               0.40         <0.001   One harmonic
+   Adenovirus          97            <0.001       July            4.8              0.002         <0.001  Two harmonics
+         hMPV          61            <0.001      April            6.4               0.23         <0.001   One harmonic
+  Enterovirus          47             0.002        May            5.8               0.24          0.005   One harmonic
+Parainfluenza          42             0.007   November            4.3              0.038          0.027  Two harmonics
+                                Model  Parameters  Log-likelihood    AIC    BIC  ΔAIC
+                            Year only           4         -2034.5 4077.1 4104.6 241.8
+     Year + first harmonic (seasonal)           6         -1980.1 3972.1 4013.4 136.8
+       Month-of-year terms (seasonal)          15         -1902.6 3835.3 3938.6   0.0
+                 Calendar-time spline          10         -1912.6 3845.2 3914.1   9.9
+Calendar-time spline + first harmonic          12         -1912.2 3848.3 3931.0  13.0 LRT p 0.628
+        Virus Rainy season (Nov–Apr), n/N (%) Dry season (May–Oct), n/N (%) Chi-square p
+   SARS-CoV-2               422/3,625 (11.6%)              198/3,613 (5.5%)       <0.001
+   Rhinovirus                245/3,625 (6.8%)              245/3,613 (6.8%)         0.97
+  Influenza A                137/3,625 (3.8%)               19/3,613 (0.5%)       <0.001
+    Bocavirus                 33/3,625 (0.9%)               89/3,613 (2.5%)       <0.001
+          RSV                 79/3,625 (2.2%)               35/3,613 (1.0%)       <0.001
+  Influenza B                 14/3,625 (0.4%)               89/3,613 (2.5%)       <0.001
+   Adenovirus                 24/3,625 (0.7%)               73/3,613 (2.0%)       <0.001
+         hMPV                 35/3,625 (1.0%)               26/3,613 (0.7%)         0.25
+  Enterovirus                 21/3,625 (0.6%)               26/3,613 (0.7%)         0.46
+Parainfluenza                 23/3,625 (0.6%)               19/3,613 (0.5%)         0.54
+{'weekly_median': 44.0, 'weekly_min': 0, 'weekly_max': 111, 'weeks_lt10': 9, 'weeks': 162, 'monthly_min': 20, 'monthly_max': 417, 'all_weeks': 181, 'all_weeks_median': 41.0, 'all_weeks_lt10': 26}

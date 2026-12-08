@@ -1,0 +1,7 @@
+Comparison,"Vaccinated / total, n","SARS-CoV-2, vaccinated, %","SARS-CoV-2, not vaccinated, %",Adjusted OR (95% CI),p
+"Any dose, 2021–2022","548 / 2,407",16.2,12.9,1.40 (1.04–1.88),0.025
+"Any dose, 2023","706 / 2,595",5.4,4.9,1.25 (0.82–1.90),0.31
+"Any dose, 2024–2025","351 / 2,282",9.1,6.7,0.96 (0.61–1.52),0.86
+"Any dose, all periods","1,605 / 7,284",9.9,8.1,1.26 (1.02–1.55),0.035
+"1 dose versus no vaccine, all periods","682 / 6,361",9.4,8.1,1.21 (0.91–1.61),0.20
+"2 doses versus no vaccine, all periods","923 / 6,602",10.3,8.1,1.31 (1.01–1.70),0.044

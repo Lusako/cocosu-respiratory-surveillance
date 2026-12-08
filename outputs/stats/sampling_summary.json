@@ -1,0 +1,12 @@
+{
+ "weekly_median": 44.0,
+ "weekly_min": 0,
+ "weekly_max": 111,
+ "weeks_lt10": 9,
+ "weeks": 162,
+ "monthly_min": 20,
+ "monthly_max": 417,
+ "all_weeks": 181,
+ "all_weeks_median": 41.0,
+ "all_weeks_lt10": 26
+}

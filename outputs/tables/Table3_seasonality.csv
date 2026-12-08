@@ -1,0 +1,11 @@
+Virus,Detections,"First harmonic, q",Peak month,Peak:trough OR,"Second harmonic, p","Month terms, p",Best fit (AIC)
+SARS-CoV-2†,620,<0.001,February,3.7,<0.001,<0.001,Month terms
+Rhinovirus,490,0.75,none,1.1,0.002,0.008,Two harmonics
+Influenza A,156,<0.001,March,62.9,0.98,<0.001,Month terms
+Bocavirus,122,<0.001,September,5.7,0.38,<0.001,One harmonic
+RSV,114,<0.001,March,6.7,0.014,<0.001,Two harmonics
+Influenza B,103,<0.001,July,17.3,0.40,<0.001,One harmonic
+Adenovirus,97,<0.001,July,4.8,0.002,<0.001,Two harmonics
+hMPV,61,<0.001,April,6.4,0.23,<0.001,One harmonic
+Enterovirus,47,0.002,May,5.8,0.24,0.005,One harmonic
+Parainfluenza,42,0.007,November,4.3,0.038,0.027,Two harmonics

@@ -1,0 +1,35 @@
+                    Pair  Observed  Expected, all q, all  Expected, within month q, within month  Expected, within month and age q, within month and age
+Rhinovirus + Influenza A         0           10.5  0.018                    10.0           0.018                             9.8                   0.018
+ SARS-CoV-2 + Rhinovirus        23           41.8  0.027                    34.9            0.25                            35.6                    0.13
+SARS-CoV-2 + Influenza A         3           13.3  0.030                    12.2           0.027                            11.5                   0.072
+  SARS-CoV-2 + Bocavirus        20           10.5  0.090                     9.4           0.030                            10.7                   0.078
+Rhinovirus + Influenza B         2            6.9   0.44                     7.7            0.28                             8.3                    0.16
+SARS-CoV-2 + Influenza B         3            8.8   0.37                     4.6            1.00                             4.6                    1.00
+        Rhinovirus + RSV         4            7.8   0.79                     9.6            0.44                             9.4                    0.43
+ SARS-CoV-2 + Adenovirus        12            8.3   0.79                     6.9            0.46                             7.0                    0.48
+              Age group Participants  Any virus detected, n Co-detection, n (%)  95% CI Co-detection among virus-positive, %
+                    0–4          751                    284           40 (5.3%) 3.9–7.2                        14.1 (40/284)
+                   5–14          477                    144           12 (2.5%) 1.4–4.3                         8.3 (12/144)
+                  15–24        1,945                    463           39 (2.0%) 1.5–2.7                         8.4 (39/463)
+                  25–44        3,368                    698           33 (1.0%) 0.7–1.4                         4.7 (33/698)
+                    45+          742                    154            8 (1.1%) 0.5–2.1                          5.2 (8/154)
+All with a recorded age        7,283                   1743          132 (1.8%) 1.5–2.1                       7.6 (132/1743)
+{
+ "chi2_p": 3.341465377497387e-14,
+ "trend_p": 2.0439199260262282e-14,
+ "u15_vs_older_fisher_p": 4.526270751336354e-10,
+ "pairwise_holm": {
+  "0\u20134 vs 5\u201314": 0.09685844563725979,
+  "0\u20134 vs 15\u201324": 0.00013661888135194848,
+  "0\u20134 vs 25\u201344": 1.5171979563012082e-11,
+  "0\u20134 vs 45+": 2.1418207706444984e-05,
+  "5\u201314 vs 15\u201324": 0.9555595623875885,
+  "5\u201314 vs 25\u201344": 0.057013002066927415,
+  "5\u201314 vs 45+": 0.25989055359053126,
+  "15\u201324 vs 25\u201344": 0.019894833910482235,
+  "15\u201324 vs 45+": 0.4108645972838582,
+  "25\u201344 vs 45+": 0.9555595623875885
+ },
+ "under15_share_of_participants_pct": 16.8611835781958,
+ "under15_share_of_codetections": "52/132"
+}

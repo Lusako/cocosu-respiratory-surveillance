@@ -1,0 +1,46 @@
+Pair,Observed,"Expected, all","q, all","Expected, within month","q, within month","Expected, within month and age","q, within month and age"
+Rhinovirus + Influenza A,0,10.5,0.018,10.0,0.018,9.8,0.018
+SARS-CoV-2 + Rhinovirus,23,41.8,0.027,34.9,0.25,35.6,0.13
+SARS-CoV-2 + Influenza A,3,13.3,0.030,12.2,0.027,11.5,0.072
+SARS-CoV-2 + Bocavirus,20,10.5,0.090,9.4,0.030,10.7,0.078
+Rhinovirus + Influenza B,2,6.9,0.44,7.7,0.28,8.3,0.16
+SARS-CoV-2 + Influenza B,3,8.8,0.37,4.6,1.00,4.6,1.00
+Rhinovirus + RSV,4,7.8,0.79,9.6,0.44,9.4,0.43
+SARS-CoV-2 + Adenovirus,12,8.3,0.79,6.9,0.46,7.0,0.48
+Influenza A + Parainfluenza,0,0.9,1.00,1.5,1.00,2.4,0.50
+SARS-CoV-2 + Enterovirus,8,4.0,0.52,5.5,1.00,5.2,1.00
+hMPV + Parainfluenza,2,0.4,0.54,0.4,0.67,0.6,0.94
+Adenovirus + Parainfluenza,2,0.6,0.79,0.4,0.72,0.5,0.79
+Influenza A + Influenza B,0,2.2,0.79,1.2,1.00,1.3,1.00
+Influenza A + Adenovirus,0,2.1,0.79,1.1,1.00,1.0,1.00
+Bocavirus + Adenovirus,4,1.7,0.79,1.8,0.98,2.9,1.00
+Adenovirus + Enterovirus,2,0.6,0.81,0.7,1.00,0.8,1.00
+SARS-CoV-2 + RSV,12,9.9,1.00,12.0,1.00,11.9,1.00
+SARS-CoV-2 + hMPV,4,5.2,1.00,4.1,1.00,3.7,1.00
+SARS-CoV-2 + Parainfluenza,3,3.6,1.00,2.7,1.00,2.3,1.00
+Rhinovirus + Bocavirus,7,8.3,1.00,7.0,1.00,8.3,1.00
+Rhinovirus + Adenovirus,7,6.6,1.00,6.5,1.00,8.2,1.00
+Rhinovirus + hMPV,5,4.1,1.00,4.6,1.00,4.6,1.00
+Rhinovirus + Enterovirus,5,3.2,1.00,2.6,1.00,2.9,1.00
+Rhinovirus + Parainfluenza,2,2.8,1.00,3.7,1.00,3.8,1.00
+Influenza A + Bocavirus,2,2.6,1.00,1.0,1.00,1.3,1.00
+Influenza A + RSV,1,2.5,1.00,2.4,1.00,2.7,1.00
+Influenza A + hMPV,1,1.3,1.00,0.9,1.00,1.0,1.00
+Influenza A + Enterovirus,0,1.0,1.00,0.7,1.00,0.6,1.00
+Bocavirus + RSV,1,2.0,1.00,1.4,1.00,2.5,1.00
+Bocavirus + Influenza B,2,1.7,1.00,2.5,1.00,3.3,1.00
+Bocavirus + hMPV,0,1.0,1.00,0.6,1.00,1.0,1.00
+Bocavirus + Enterovirus,1,0.8,1.00,0.9,1.00,1.0,1.00
+Bocavirus + Parainfluenza,1,0.7,1.00,0.6,1.00,0.8,1.00
+RSV + Influenza B,0,1.6,1.00,1.4,1.00,1.7,1.00
+RSV + Adenovirus,1,1.6,1.00,1.3,1.00,1.9,1.00
+RSV + hMPV,0,1.0,1.00,0.9,1.00,1.5,1.00
+RSV + Enterovirus,0,0.7,1.00,0.9,1.00,1.2,1.00
+RSV + Parainfluenza,0,0.7,1.00,0.6,1.00,1.0,1.00
+Influenza B + Adenovirus,1,1.4,1.00,2.0,1.00,2.6,1.00
+Influenza B + hMPV,0,0.9,1.00,0.7,1.00,0.8,1.00
+Influenza B + Enterovirus,0,0.7,1.00,0.5,1.00,0.5,1.00
+Influenza B + Parainfluenza,0,0.6,1.00,0.4,1.00,0.5,1.00
+Adenovirus + hMPV,1,0.8,1.00,0.6,1.00,1.3,1.00
+hMPV + Enterovirus,0,0.4,1.00,0.5,1.00,0.4,1.00
+Enterovirus + Parainfluenza,0,0.3,1.00,0.1,1.00,0.3,1.00

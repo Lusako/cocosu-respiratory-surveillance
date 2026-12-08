@@ -1,0 +1,13 @@
+{
+ "n": 7284,
+ "ari": 3135,
+ "non_ari": 2373,
+ "discordant": 1776,
+ "any_virus": 1743,
+ "any_virus_ari_pct": 28.00637958532695,
+ "any_virus_non_pct": 18.120522545301306,
+ "any_virus_p": 1.3669818933894338e-17,
+ "influenza_c": 20,
+ "parechovirus": 7,
+ "onset_window_days": 14
+}

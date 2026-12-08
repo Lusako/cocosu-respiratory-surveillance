@@ -1,0 +1,6 @@
+Model,Parameters,Log-likelihood,AIC,ΔAIC,BIC
+Year only,4,-2034.5,4077.1,241.8,4104.6
+Year + first harmonic (seasonal),6,-1980.1,3972.1,136.8,4013.4
+Month-of-year terms (seasonal),15,-1902.6,3835.3,0.0,3938.6
+Calendar-time spline,10,-1912.6,3845.2,9.9,3914.1
+Calendar-time spline + first harmonic,12,-1912.2,3848.3,13.0,3931.0
