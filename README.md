@@ -4,8 +4,6 @@ Data, analysis code and outputs for the manuscript *CoCoSu_Manuscript* (respirat
 seasonality, age patterns, symptom associations and co-detection among 7,284 symptomatic participants
 recruited at five primary healthcare facilities, August 2021 to February 2025).
 
-Everything in the manuscript's tables, figures and quoted statistics is produced by the scripts here.
-
 ## Quick start
 
 ```bash
