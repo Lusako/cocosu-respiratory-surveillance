@@ -42,19 +42,6 @@ Table S3 (primer and probe sequences) is reference material, not an analysis out
 - Temporal analyses use enrolment from 1 January 2022 (7,238 participants).
 - Co-detection permutation tests use exact hypergeometric sampling within strata, which is equivalent to permuting one virus's status within the stratum. Seed: `SEED` in `common.py`.
 
-## Reproducibility status against manuscript v9
-
-| Output | Status |
-|---|---|
-| Tables 1, 2, 4, 7; Table S2 | Reproduce exactly |
-| Table 3, Table S1 | Reproduce exactly, except the rhinovirus peak:trough OR (computed 1.1; manuscript 1.0) |
-| Table 5 / Figure 5 | Reproduce exactly (20 of 110 significant) |
-| Table 6 / Figure 6 | Observed and expected counts reproduce; permutation q-values vary slightly with the random draw, see below |
-| Tables S4, S5 | Close but not exact: the original spline settings were not recoverable, so adjusted ORs differ in the second decimal for some viruses |
-| Figures | Drawn by `scripts/figstyle.py` to follow the v9 figures (layout, palette, panel order, fonts, axis ranges). Data-driven elements match; smooth curves and CI bands can differ slightly because the original spline and band settings were not recoverable, and Fig. 5 is regenerated rather than copied. They are not pixel-identical |
-
-**Permutation precision.** With 5,000 permutations, q-values near 0.05 are not stable. At 100,000 permutations, SARS-CoV-2 + influenza A within month and age has q = 0.049 and SARS-CoV-2 + bocavirus within month and age has q = 0.049 (manuscript: 0.036 and 0.060). Treat conclusions that rest on these two pairs as borderline.
-
 ## Data and privacy
 
 The dataset contains no names, participant or sample IDs, dates of birth, staff PINs or free-text fields; participants carry an arbitrary ID (`P00001`...). It does retain enrolment date, symptom-onset date, exact age, sex and clinic, which together can be indirectly identifying in a small surveillance cohort. Check consent and data-sharing terms (COMREC P.08/20/3099; LSTMREC 21-058) before making the repository public.
