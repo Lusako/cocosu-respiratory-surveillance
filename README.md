@@ -1,6 +1,6 @@
 # CoCoSu: respiratory virus surveillance in Blantyre, Malawi
 
-Data, analysis code and outputs for the manuscript *CoCoSu_Manuscript_v9* (respiratory virus detection,
+Data, analysis code and outputs for the manuscript *CoCoSu_Manuscript* (respiratory virus detection,
 seasonality, age patterns, symptom associations and co-detection among 7,284 symptomatic participants
 recruited at five primary healthcare facilities, August 2021 to February 2025).
 
