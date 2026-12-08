@@ -22,7 +22,7 @@ Outputs are written to `outputs/tables` (CSV), `outputs/figures` (PNG, 300 dpi) 
 |---|---|
 | `data/cocosu_analysis_dataset.csv` | De-identified analysis dataset: one row per enrolled participant (7,354 rows; the 7,284 with at least one reported symptom form the analysis cohort). |
 | `scripts/00_deidentify_raw_data.py` | Builds the dataset above from the raw REDCap export. Not run by `run_all.sh`; the raw file is not distributed. |
-| `scripts/figstyle.py` | All figure drawing, so every figure shares the v9 style. |
+| `scripts/figstyle.py` | All figure drawing. |
 | `scripts/common.py` | Cohort definition, consensus ARI classification, virus flags, Wilson CIs, BH and Holm corrections, Firth regression. |
 | `scripts/01_tables1_2_fig1_fig2.py` | Table 1, Table 2, Figure 1, Figure 2 |
 | `scripts/02_seasonality.py` | Table 3, Table S1, Table S2, Figure 3, Figures S1 and S2 |
