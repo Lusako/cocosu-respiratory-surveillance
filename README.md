@@ -45,7 +45,3 @@ Table S3 (primer and probe sequences) is reference material, not an analysis out
 - Consensus ARI: at least one of cough, sore throat, shortness of breath/tachypnoea or runny nose with onset 0-14 days before sampling, **and** clinician-recorded suspicion of ARI. Symptomatic non-ARI meets neither criterion; discordant participants (1,776) are excluded from ARI vs non-ARI comparisons only. Change `ONSET_WINDOW_DAYS` in `common.py` to vary the window.
 - Temporal analyses use enrolment from 1 January 2022 (7,238 participants).
 - Co-detection permutation tests use exact hypergeometric sampling within strata, which is equivalent to permuting one virus's status within the stratum. Seed: `SEED` in `common.py`.
-  
-## Data and privacy
-
-The dataset contains no names, participant or sample IDs, dates of birth, staff PINs or free-text fields; participants carry an arbitrary ID (`P00001`...). It does retain enrolment date, symptom-onset date, exact age, sex and clinic, which together can be indirectly identifying in a small surveillance cohort. Check consent and data-sharing terms (COMREC P.08/20/3099; LSTMREC 21-058) before making the repository public.
