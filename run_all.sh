@@ -13,8 +13,8 @@ if [ ! -f data/cocosu_analysis_dataset.csv ]; then
 fi
 mkdir -p outputs/tables outputs/figures outputs/stats
 cd scripts
-for s in 01_tables1_2_fig1_fig2 02_seasonality 03_age_patterns 04_symptom_associations 05_codetection 06_vaccination_hiv; do
+for s in 01_tables1_2_fig1_fig2 02_seasonality 03_age_patterns 04_symptom_associations 05_codetection 06_vaccination_hiv 08_age_spline_knots 07_source_data_workbook; do
   echo "==> $s"
-  "$PY" "$s.py" > "../outputs/stats/log_$s.txt" 2>&1 || { echo "FAILED: $s (see outputs/stats/log_$s.txt)" >&2; exit 1; }
+  "$PY" "$s.py" > "../outputs/stats/log_$s.txt" 2>&1 || { echo "FAILED: $s (full log: outputs/stats/log_$s.txt)" >&2; tail -n 15 "../outputs/stats/log_$s.txt" >&2; exit 1; }
 done
 echo "Done. Tables: outputs/tables  Figures: outputs/figures  Statistics: outputs/stats"
