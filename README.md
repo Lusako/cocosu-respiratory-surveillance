@@ -1,8 +1,7 @@
 # Respiratory virus detection, seasonality and clinical presentation among symptomatic primary healthcare attendees in Blantyre, Malawi, 2021–2025
 
-Data, analysis code and outputs for the manuscript *CoCoSu_Manuscript_v9* (respiratory virus detection,
-seasonality, age patterns, symptom associations and co-detection among 7,284 symptomatic participants
-recruited at five primary healthcare facilities, August 2021 to February 2025).
+Data, analysis code and outputs for the manuscript among 7,284 symptomatic participants
+recruited at five primary healthcare facilities, August 2021 to February 2025.
 
 Everything in the manuscript's tables, figures and quoted statistics is produced by the scripts here.
 Nothing that writes the Word documents is included.
