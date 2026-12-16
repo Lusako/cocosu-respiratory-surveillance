@@ -23,8 +23,26 @@ def wil(k, n, z=1.959964):
     return p, c - h, c + h
 
 
+_SRC = []
+
+
+def _rec(panel, series, x, y, lo=None, hi=None, k=None, n=None, note=None):
+    """Record one plotted value for the figure's source-data CSV."""
+    _SRC.append(dict(panel=panel, series=series, x=x, y=y, ci_low=lo, ci_high=hi, n_positive=k, n_total=n, note=note))
+
+
 def _save(fig, path):
+    import pandas as pd
     fig.savefig(path, dpi=300); plt.close(fig)
+    sd = os.path.join(os.path.dirname(os.path.dirname(path)), "source_data"); os.makedirs(sd, exist_ok=True)
+    df = pd.DataFrame(_SRC); _SRC.clear()
+    if len(df):
+        df = df.dropna(axis=1, how="all")
+        for c_ in ("n_positive", "n_total"):
+            if c_ in df: df[c_] = df[c_].astype("Int64")
+        for c_ in ("y", "ci_low", "ci_high"):
+            if c_ in df: df[c_] = pd.to_numeric(df[c_], errors="coerce").round(3)
+        df.to_csv(os.path.join(sd, os.path.splitext(os.path.basename(path))[0] + "_source_data.csv"), index=False)
 
 
 def _axpx(fig, W, H, x0, y0, x1, y1):
@@ -39,6 +57,8 @@ def figure1(ag_labels, ari_pct, ag_n, any_virus, M, ylabels, xlabels, path):
     a = _axpx(fig, W, H, 170, 93, 890, 617)
     a.bar(range(5), ari_pct, color=ARI_C, width=0.72, edgecolor="white", lw=0.8, label="ARI")
     a.bar(range(5), 100 - np.array(ari_pct), bottom=ari_pct, color=NON_C, width=0.72, edgecolor="white", lw=0.8, label="Symptomatic Non-ARI")
+    for i, lab in enumerate(ag_labels):
+        _rec("A", "ARI (% of group)", lab, ari_pct[i], n=int(ag_n[i])); _rec("A", "Symptomatic non-ARI (% of group)", lab, 100 - ari_pct[i], n=int(ag_n[i]))
     a.set_ylim(0, 100); a.set_xlim(-0.6, 4.6); a.set_xticks(range(5))
     a.set_xticklabels([f"{k}\n{int(v):,}" for k, v in zip(ag_labels, ag_n)], fontsize=6.3)
     a.tick_params(axis="y", labelsize=7.6); a.set_ylabel("Participants (%)", fontsize=8.4); a.set_xlabel("Age group, years (n)", fontsize=8.4)
@@ -48,13 +68,15 @@ def figure1(ag_labels, ari_pct, ag_n, any_virus, M, ylabels, xlabels, path):
         fig.text(x / W, 1 - y / H, t, fontsize=12.6, fontweight="bold", va="center")
     b = _axpx(fig, W, H, 1228, 93, 1857, 617)
     for i, (g, c) in enumerate((("ARI", ARI_C), ("non-ARI", NON_C))):
-        k, n = any_virus[g]; p, lo, hi = wil(k, n)
+        k, n = any_virus[g]; p, lo, hi = wil(k, n); _rec("B", g, "Any virus detected (%)", 100 * p, 100 * lo, 100 * hi, int(k), int(n))
         b.errorbar(p * 100, i, xerr=[[p * 100 - lo * 100], [hi * 100 - p * 100]], fmt="o", color=c, ms=6, capsize=2.5, lw=1.6)
         b.text(hi * 100 + 1.2, i - 0.03, f"{p*100:.1f}%", fontsize=7.6, va="center")
     b.set_yticks([0, 1]); b.set_yticklabels(["ARI", "Symptomatic\nnon-ARI"], fontsize=8.4); b.set_ylim(1.6, -0.6)
     b.set_xlim(0, 40); b.set_xticks([0, 10, 20, 30, 40]); b.tick_params(axis="x", labelsize=8.4); b.set_xlabel("Any virus detected (%)", fontsize=8.4)
     c = _axpx(fig, W, H, 172, 942, 1829, 1619)
     c.spines[:].set_visible(False)
+    for i in range(M.shape[0]):
+        for j in range(M.shape[1]): _rec("C", ylabels[i], xlabels[j], M[i, j], note="% of age group reporting symptom (all 7,284 participants)")
     im = c.imshow(M, cmap=BLUES, vmin=0, vmax=100, aspect="auto")
     for i in range(M.shape[0]):
         for j in range(M.shape[1]):
@@ -74,12 +96,12 @@ def figure2(viruses, all_counts, N, grp_counts, path):
     A = fig.add_axes([368 * s / W2, 1 - 1011 * s / H2, (1048 - 368) * s / W2, (1011 - 105) * s / H2])
     B = fig.add_axes([1109 * s / W2, 1 - 1011 * s / H2, (1958 - 1109) * s / W2, (1011 - 105) * s / H2])
     for i, v in enumerate(viruses):
-        k = all_counts[v]; p, lo, hi = wil(k, N)
+        k = all_counts[v]; p, lo, hi = wil(k, N); _rec("A", v, "All participants", 100 * p, 100 * lo, 100 * hi, int(k), int(N))
         A.barh(i, p * 100, color=VCOL[v], height=0.65)
         A.errorbar(p * 100, i, xerr=[[p * 100 - lo * 100], [hi * 100 - p * 100]], color="#222", lw=1, capsize=2)
         A.text(hi * 100 + 0.35, i, f"{k:,}", va="center", fontsize=7.1)
         for g, c, off in (("non-ARI", NON_C, -0.2), ("ARI", ARI_C, 0.2)):
-            kk, nn = grp_counts[v][g]; p2, l2, h2 = wil(kk, nn)
+            kk, nn = grp_counts[v][g]; p2, l2, h2 = wil(kk, nn); _rec("B", v, g, 100 * p2, 100 * l2, 100 * h2, int(kk), int(nn))
             B.errorbar(p2 * 100, i + off, xerr=[[p2 * 100 - l2 * 100], [h2 * 100 - p2 * 100]], fmt="o", color=c, ms=3.8, lw=1.4, capsize=0)
         B.axhline(i + 0.5, color="#eee", lw=0.7, zorder=0)
     n = len(viruses)
@@ -105,6 +127,12 @@ def figure3(panels, path):
         r, c = divmod(idx, 4)
         ax = fig.add_axes([lefts[c], rows[r][0], wd, rows[r][1]])
         col = VCOL[p["name"]]
+        import matplotlib.dates as _md
+        xf = (lambda v_: _md.num2date(v_).strftime("%Y-%m-%d")) if p["name"] == "SARS-CoV-2" else (lambda v_: v_)
+        L = "ABCDEFGH"[idx]
+        for xx, yy, l_, h_ in zip(p["x"], p["y"], p["lo"], p["hi"]): _rec(L, p["name"] + " fitted", xf(xx), yy, l_, h_, note="fitted % positive" + (" (date)" if p["name"] == "SARS-CoV-2" else " (day of year)"))
+        for xx, kk, nn in zip(p["px"], p["pk"], p["pn"]):
+            pp, lo, hi = wil(kk, nn); _rec(L, p["name"] + " observed", xf(xx), 100 * pp, 100 * lo, 100 * hi, int(kk), int(nn), note="observed monthly % positive")
         for (x0, x1) in p["shade"]:
             ax.axvspan(x0, x1, color="#f2f2f2", lw=0, zorder=0)
         ax.fill_between(p["x"], p["lo"], p["hi"], color=col, alpha=.25, lw=0)
@@ -132,6 +160,10 @@ def figure4(panels, hist_ages, path):
     bottoms = [1 - 480 / H, 1 - 1052 / H, 1 - 1624 / H]; ht = 382 / H
     for idx, p in enumerate(panels):
         r, c = divmod(idx, 3); ax = fig.add_axes([lefts[c], bottoms[r], wd, ht]); col = VCOL[p["name"]]
+        L = "ABCDEFGH"[idx]
+        for xx, yy, l_, h_ in zip(p["x"], p["y"], p["lo"], p["hi"]): _rec(L, p["name"] + " fitted", xx, yy, l_, h_, note="fitted % positive by age (years)")
+        for xx, kk, nn in zip(p["px"], p["pk"], p["pn"]):
+            pp, lo, hi = wil(kk, nn); _rec(L, p["name"] + " observed", xx, 100 * pp, 100 * lo, 100 * hi, int(kk), int(nn), note="observed % positive in age group, plotted at median age")
         ax.fill_between(p["x"], p["lo"], p["hi"], color=col, alpha=.22, lw=0)
         ax.plot(p["x"], p["y"], color=col, lw=2.4)
         for x, k, n in zip(p["px"], p["pk"], p["pn"]):
@@ -142,6 +174,8 @@ def figure4(panels, hist_ages, path):
         ax.text(0.0, 1.09, f"{p['name']} (n={p['n']})", transform=ax.transAxes, color=col, fontweight="bold", fontsize=8.6)
         fig.text(lefts[c] - 142 / W, 1 - (47 + 572 * r) / H, "ABCDEFGH"[idx] + ".", fontsize=12, fontweight="bold", va="center")
     ax = fig.add_axes([lefts[2], bottoms[2], wd, ht])
+    cnt, edges = np.histogram(hist_ages, bins=np.arange(0, 92, 2))
+    for c_, e_ in zip(cnt, edges[:-1]): _rec("I", "Age distribution", f"{e_:.0f}-{e_+2:.0f}", int(c_), note="participants per 2-year age bin (ages >90 set to 90)")
     ax.hist(hist_ages, bins=np.arange(0, 92, 2), color="#707070")
     ax.set_xlim(0, 88); ax.set_xticks([0, 25, 50, 75]); ax.set_xlabel("Age (years)", fontsize=7.8); ax.set_ylabel("Participants (n)", fontsize=7.8); ax.tick_params(labelsize=8.4)
     ax.text(0.0, 1.09, "Age distribution", transform=ax.transAxes, fontweight="bold", fontsize=8.6)
@@ -155,6 +189,8 @@ def figure5(OR, Q, INTERP, row_labels, col_labels, path):
     fig = plt.figure(figsize=(W / 300, H / 300), dpi=300)
     ax = _axpx(fig, W, H, 410, 29, 2069, 1277)
     ax.spines[:].set_visible(False)
+    for i in range(OR.shape[0]):
+        for j in range(OR.shape[1]): _rec("A", row_labels[i], col_labels[j].replace("\n", " "), OR[i, j], k=None, note=f"adjusted OR; BH q={Q[i,j]:.4g}; interpretable={bool(INTERP[i,j])}")
     L = np.log2(OR); im = ax.imshow(L, cmap=DIV, vmin=-3, vmax=3, aspect="auto")
     for i in range(OR.shape[0]):
         for j in range(OR.shape[1]):
@@ -176,6 +212,9 @@ def figure6(viruses, totals, O, E, SIG, path):
     fig = plt.figure(figsize=(W / 300, H / 300), dpi=300)
     ax = _axpx(fig, W, H, 242, 30, 1685, 1322); ax.spines[:].set_visible(False)
     n = len(viruses); ratio = np.log2((O + .5) / (E + .5))
+    for i in range(n):
+        _rec("A", viruses[i], viruses[i], int(totals[i]), note="total detections (diagonal)")
+        for j in range(i + 1, n): _rec("A", f"{viruses[i]} + {viruses[j]}", "observed / expected", float(O[i, j]), note=f"expected={E[i,j]:.2f}; ratio (0.5 continuity)={2**ratio[i,j]:.3f}; BH q<0.05={bool(SIG[i,j])}")
     for i in range(n):
         for j in range(n):
             if i == j:
@@ -207,10 +246,11 @@ def figure7(labels, k, n, brackets, chi_txt, trend_txt, path):
         ax = _axpx(fig, W, H, 185, 45, 1395, 978)
         his = []
         for i in range(len(labels)):
-            p, lo, hi = wil(k[i], n[i]); his.append(100 * hi)
+            p, lo, hi = wil(k[i], n[i]); his.append(100 * hi); _rec("A", "Two or more viruses", labels[i], 100 * p, 100 * lo, 100 * hi, int(k[i]), int(n[i]))
             ax.bar(i, 100 * p, width=.7, color="#707070")
             ax.errorbar(i, 100 * p, yerr=[[100 * (p - lo)], [100 * (hi - p)]], color="#222", lw=1.4, capsize=3, capthick=1.4)
             ax.text(i, 100 * hi + .12, f"{k[i]}/{n[i]:,}", ha="center", va="bottom", fontsize=7)
+        for (i_, j_), st_ in brackets: _rec("A", "Holm-adjusted pairwise Fisher", f"{labels[i_]} vs {labels[j_]}", None, note=st_)
         base = max(his) + .65
         for lvl, ((i, j), stars) in enumerate(brackets):
             y = base + .43 * lvl
@@ -243,9 +283,13 @@ def figureS1(months, n_month, series, rainy_spans, path):
         for s0, s1 in rainy_spans:
             a0.axvspan(mdates.date2num(s0), mdates.date2num(s1), color="#f2f2f2", lw=0, zorder=0)
         a0.set_xlim(*xlim); a0.set_xticks(x[tk]); a0.tick_params(labelbottom=False)
+    for m_, c_ in zip(months, n_month): _rec("A", "Participants sampled", m_.strftime("%Y-%m"), int(c_))
     axs[0].bar(x, n_month, width=25, color="#707070"); axs[0].set_ylabel("Samples\n(n)", fontsize=7.8); axs[0].tick_params(labelsize=8.2)
     for a0, (name, k, n, roll) in zip(axs[1:], series):
         col = VCOL[name]
+        for mo_, ki, ni, rl in zip(months, k, n, roll):
+            pp, lo, hi = wil(ki, ni) if ni > 0 else (np.nan, np.nan, np.nan)
+            _rec("B", name, mo_.strftime("%Y-%m"), 100 * pp if ni >= 10 else None, 100 * lo if ni >= 10 else None, 100 * hi if ni >= 10 else None, int(ki), int(ni), note=f"centred 3-month rolling % = {rl:.2f}; monthly point omitted if n<10")
         for xi, ki, ni in zip(x, k, n):
             if ni < 10: continue                      # months with fewer than 10 samples are omitted
             p, lo, hi = wil(ki, ni); a0.plot([xi, xi], [100 * lo, 100 * hi], color=col, alpha=.4, lw=.9, zorder=2)
@@ -273,6 +317,11 @@ def figureS2(weeks, n_week, pct, share, order, rainy_spans, ok, path):
         if a0 is not C:
             for s0, s1 in rainy_spans: a0.axvspan(mdates.date2num(s0), mdates.date2num(s1), color="#eeeeee", lw=0, zorder=0)
         a0.set_xlim(*xlim)
+    for wk_, c_, o_ in zip(weeks, n_week, ok): _rec("A", "Participants sampled", wk_.strftime("%Y-%m-%d"), int(c_), note="week starting; weeks with n<10 left blank in B and C" if not o_ else None)
+    for v in order:
+        for wk_, a_, s_ in zip(weeks, pct[v], share[v]):
+            _rec("B", v, wk_.strftime("%Y-%m-%d"), None if np.isnan(a_) else float(a_), note="% of participants sampled in the week positive")
+            _rec("C", v, wk_.strftime("%Y-%m-%d"), None if np.isnan(s_) else float(s_), note="share of detections, rolling 4 weeks")
     A.bar(x, n_week, width=w, color=["#505050" if o else "#bdbdbd" for o in ok], align="edge")
     bottom = np.zeros(len(x)); bottom2 = np.zeros(len(x))
     for v in order:
