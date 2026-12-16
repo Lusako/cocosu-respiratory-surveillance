@@ -1,0 +1,73 @@
+panel,series,x,y,ci_low,ci_high,n_positive,n_total,note
+A,ARI (% of group),0-4,75.468,,,,587,
+A,Symptomatic non-ARI (% of group),0-4,24.532,,,,587,
+A,ARI (% of group),5-14,70.588,,,,374,
+A,Symptomatic non-ARI (% of group),5-14,29.412,,,,374,
+A,ARI (% of group),15-24,53.96,,,,1490,
+A,Symptomatic non-ARI (% of group),15-24,46.04,,,,1490,
+A,ARI (% of group),25-44,53.185,,,,2512,
+A,Symptomatic non-ARI (% of group),25-44,46.815,,,,2512,
+A,ARI (% of group),45+,52.941,,,,544,
+A,Symptomatic non-ARI (% of group),45+,47.059,,,,544,
+B,ARI,Any virus detected (%),28.006,26.462,29.604,878,3135,
+B,non-ARI,Any virus detected (%),18.121,16.623,19.721,430,2373,
+C,0-4 y,Cough,78.029,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Headache,6.258,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Runny nose,45.007,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Myalgia,1.465,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Fever,46.871,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Chest pain,1.731,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Abdominal pain,7.457,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Sore throat,1.332,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Cough with sputum,3.728,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Diarrhoea,10.919,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Shortness of breath,4.927,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,0-4 y,Fatigue/malaise,0.799,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Cough,72.956,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Headache,27.044,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Runny nose,32.914,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Myalgia,6.289,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Fever,33.962,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Chest pain,3.774,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Abdominal pain,14.256,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Sore throat,8.176,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Cough with sputum,5.031,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Diarrhoea,4.822,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Shortness of breath,2.935,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,5-14 y,Fatigue/malaise,0.839,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Cough,56.607,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Headache,37.738,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Runny nose,30.694,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Myalgia,25.398,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Fever,16.452,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Chest pain,8.689,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Abdominal pain,10.334,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Sore throat,10.026,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Cough with sputum,6.787,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Diarrhoea,3.907,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Shortness of breath,4.01,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,15-24 y,Fatigue/malaise,2.982,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Cough,56.116,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Headache,36.015,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Runny nose,27.227,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Myalgia,25.386,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Fever,16.716,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Chest pain,11.876,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Abdominal pain,9.145,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Sore throat,10.065,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Cough with sputum,7.156,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Diarrhoea,4.929,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Shortness of breath,5.107,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,25-44 y,Fatigue/malaise,3.029,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Cough,57.008,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Headache,34.097,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Runny nose,24.259,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Myalgia,28.706,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Fever,14.016,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Chest pain,15.633,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Abdominal pain,7.143,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Sore throat,7.682,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Cough with sputum,12.399,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Diarrhoea,2.561,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Shortness of breath,6.739,,,,,"% of age group reporting symptom (all 7,284 participants)"
+C,45+ y,Fatigue/malaise,3.235,,,,,"% of age group reporting symptom (all 7,284 participants)"

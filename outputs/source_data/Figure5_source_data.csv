@@ -1,0 +1,111 @@
+panel,series,x,y,note
+A,Cough (60%),SARS-CoV-2 (n=620),0.907,adjusted OR; BH q=0.5138; interpretable=True
+A,Cough (60%),Rhinovirus (n=491),1.547,adjusted OR; BH q=0.0003222; interpretable=True
+A,Cough (60%),Influenza A (n=156),2.59,adjusted OR; BH q=4.678e-05; interpretable=True
+A,Cough (60%),Bocavirus (n=123),0.705,adjusted OR; BH q=0.2001; interpretable=True
+A,Cough (60%),RSV (n=116),1.904,adjusted OR; BH q=0.02354; interpretable=True
+A,Cough (60%),Influenza B (n=103),2.0,adjusted OR; BH q=0.02354; interpretable=True
+A,Cough (60%),Adenovirus (n=98),0.903,adjusted OR; BH q=0.7931; interpretable=True
+A,Cough (60%),hMPV (n=61),2.312,adjusted OR; BH q=0.04681; interpretable=True
+A,Cough (60%),Enterovirus (n=47),1.369,adjusted OR; BH q=0.5401; interpretable=True
+A,Cough (60%),Parainfluenza (n=42),2.355,adjusted OR; BH q=0.1083; interpretable=True
+A,Headache (33%),SARS-CoV-2 (n=620),1.26,adjusted OR; BH q=0.04681; interpretable=True
+A,Headache (33%),Rhinovirus (n=491),0.882,adjusted OR; BH q=0.5138; interpretable=True
+A,Headache (33%),Influenza A (n=156),1.427,adjusted OR; BH q=0.1288; interpretable=True
+A,Headache (33%),Bocavirus (n=123),0.987,adjusted OR; BH q=0.9698; interpretable=True
+A,Headache (33%),RSV (n=116),0.825,adjusted OR; BH q=0.5903; interpretable=True
+A,Headache (33%),Influenza B (n=103),2.75,adjusted OR; BH q=3.055e-05; interpretable=True
+A,Headache (33%),Adenovirus (n=98),0.746,adjusted OR; BH q=0.5138; interpretable=True
+A,Headache (33%),hMPV (n=61),1.096,adjusted OR; BH q=0.8579; interpretable=True
+A,Headache (33%),Enterovirus (n=47),0.87,adjusted OR; BH q=0.8148; interpretable=True
+A,Headache (33%),Parainfluenza (n=42),0.443,adjusted OR; BH q=0.1983; interpretable=True
+A,Runny nose (30%),SARS-CoV-2 (n=620),0.988,adjusted OR; BH q=0.9416; interpretable=True
+A,Runny nose (30%),Rhinovirus (n=491),1.521,adjusted OR; BH q=0.0003136; interpretable=True
+A,Runny nose (30%),Influenza A (n=156),2.747,adjusted OR; BH q=6.187e-08; interpretable=True
+A,Runny nose (30%),Bocavirus (n=123),1.494,adjusted OR; BH q=0.1188; interpretable=True
+A,Runny nose (30%),RSV (n=116),2.153,adjusted OR; BH q=0.0006022; interpretable=True
+A,Runny nose (30%),Influenza B (n=103),2.191,adjusted OR; BH q=0.0009838; interpretable=True
+A,Runny nose (30%),Adenovirus (n=98),0.917,adjusted OR; BH q=0.8172; interpretable=True
+A,Runny nose (30%),hMPV (n=61),2.403,adjusted OR; BH q=0.006463; interpretable=True
+A,Runny nose (30%),Enterovirus (n=47),2.185,adjusted OR; BH q=0.04226; interpretable=True
+A,Runny nose (30%),Parainfluenza (n=42),1.12,adjusted OR; BH q=0.837; interpretable=True
+A,Myalgia (22%),SARS-CoV-2 (n=620),1.498,adjusted OR; BH q=0.0003222; interpretable=True
+A,Myalgia (22%),Rhinovirus (n=491),0.721,adjusted OR; BH q=0.05496; interpretable=True
+A,Myalgia (22%),Influenza A (n=156),1.419,adjusted OR; BH q=0.1983; interpretable=True
+A,Myalgia (22%),Bocavirus (n=123),1.096,adjusted OR; BH q=0.8348; interpretable=True
+A,Myalgia (22%),RSV (n=116),1.192,adjusted OR; BH q=0.6414; interpretable=True
+A,Myalgia (22%),Influenza B (n=103),1.376,adjusted OR; BH q=0.4424; interpretable=True
+A,Myalgia (22%),Adenovirus (n=98),0.701,adjusted OR; BH q=0.5325; interpretable=True
+A,Myalgia (22%),hMPV (n=61),0.753,adjusted OR; BH q=0.6472; interpretable=True
+A,Myalgia (22%),Enterovirus (n=47),1.372,adjusted OR; BH q=0.5685; interpretable=True
+A,Myalgia (22%),Parainfluenza (n=42),0.55,adjusted OR; BH q=0.5138; interpretable=True
+A,Fever (21%),SARS-CoV-2 (n=620),1.127,adjusted OR; BH q=0.5138; interpretable=True
+A,Fever (21%),Rhinovirus (n=491),1.116,adjusted OR; BH q=0.5508; interpretable=True
+A,Fever (21%),Influenza A (n=156),2.713,adjusted OR; BH q=2.024e-07; interpretable=True
+A,Fever (21%),Bocavirus (n=123),0.968,adjusted OR; BH q=0.9416; interpretable=True
+A,Fever (21%),RSV (n=116),1.777,adjusted OR; BH q=0.03195; interpretable=True
+A,Fever (21%),Influenza B (n=103),1.738,adjusted OR; BH q=0.05342; interpretable=True
+A,Fever (21%),Adenovirus (n=98),1.146,adjusted OR; BH q=0.7651; interpretable=True
+A,Fever (21%),hMPV (n=61),2.137,adjusted OR; BH q=0.03195; interpretable=True
+A,Fever (21%),Enterovirus (n=47),1.051,adjusted OR; BH q=0.9416; interpretable=True
+A,Fever (21%),Parainfluenza (n=42),1.309,adjusted OR; BH q=0.6414; interpretable=True
+A,Chest pain (10%),SARS-CoV-2 (n=620),1.058,adjusted OR; BH q=0.8148; interpretable=True
+A,Chest pain (10%),Rhinovirus (n=491),0.922,adjusted OR; BH q=0.7931; interpretable=True
+A,Chest pain (10%),Influenza A (n=156),1.4,adjusted OR; BH q=0.4381; interpretable=True
+A,Chest pain (10%),Bocavirus (n=123),1.092,adjusted OR; BH q=0.8975; interpretable=True
+A,Chest pain (10%),RSV (n=116),1.508,adjusted OR; BH q=0.39; interpretable=True
+A,Chest pain (10%),Influenza B (n=103),2.049,adjusted OR; BH q=0.05496; interpretable=True
+A,Chest pain (10%),Adenovirus (n=98),0.8,adjusted OR; BH q=0.7931; interpretable=True
+A,Chest pain (10%),hMPV (n=61),0.097,adjusted OR; BH q=0.2807; interpretable=False
+A,Chest pain (10%),Enterovirus (n=47),1.588,adjusted OR; BH q=0.5325; interpretable=True
+A,Chest pain (10%),Parainfluenza (n=42),1.48,adjusted OR; BH q=0.6414; interpretable=True
+A,Abdominal pain (9%),SARS-CoV-2 (n=620),1.001,adjusted OR; BH q=0.9952; interpretable=True
+A,Abdominal pain (9%),Rhinovirus (n=491),0.74,adjusted OR; BH q=0.2579; interpretable=True
+A,Abdominal pain (9%),Influenza A (n=156),0.691,adjusted OR; BH q=0.5138; interpretable=True
+A,Abdominal pain (9%),Bocavirus (n=123),0.931,adjusted OR; BH q=0.9112; interpretable=True
+A,Abdominal pain (9%),RSV (n=116),0.287,adjusted OR; BH q=0.09776; interpretable=True
+A,Abdominal pain (9%),Influenza B (n=103),0.729,adjusted OR; BH q=0.6414; interpretable=True
+A,Abdominal pain (9%),Adenovirus (n=98),1.563,adjusted OR; BH q=0.3263; interpretable=True
+A,Abdominal pain (9%),hMPV (n=61),1.276,adjusted OR; BH q=0.7415; interpretable=True
+A,Abdominal pain (9%),Enterovirus (n=47),1.538,adjusted OR; BH q=0.5401; interpretable=True
+A,Abdominal pain (9%),Parainfluenza (n=42),0.333,adjusted OR; BH q=0.4424; interpretable=False
+A,Sore throat (9%),SARS-CoV-2 (n=620),1.35,adjusted OR; BH q=0.1083; interpretable=True
+A,Sore throat (9%),Rhinovirus (n=491),1.094,adjusted OR; BH q=0.7806; interpretable=True
+A,Sore throat (9%),Influenza A (n=156),1.373,adjusted OR; BH q=0.5004; interpretable=True
+A,Sore throat (9%),Bocavirus (n=123),1.034,adjusted OR; BH q=0.949; interpretable=True
+A,Sore throat (9%),RSV (n=116),0.644,adjusted OR; BH q=0.5325; interpretable=True
+A,Sore throat (9%),Influenza B (n=103),1.755,adjusted OR; BH q=0.1983; interpretable=True
+A,Sore throat (9%),Adenovirus (n=98),1.042,adjusted OR; BH q=0.949; interpretable=True
+A,Sore throat (9%),hMPV (n=61),0.502,adjusted OR; BH q=0.5325; interpretable=False
+A,Sore throat (9%),Enterovirus (n=47),2.077,adjusted OR; BH q=0.2102; interpretable=True
+A,Sore throat (9%),Parainfluenza (n=42),0.749,adjusted OR; BH q=0.8127; interpretable=False
+A,Cough with sputum (7%),SARS-CoV-2 (n=620),1.382,adjusted OR; BH q=0.1112; interpretable=True
+A,Cough with sputum (7%),Rhinovirus (n=491),1.157,adjusted OR; BH q=0.6414; interpretable=True
+A,Cough with sputum (7%),Influenza A (n=156),1.27,adjusted OR; BH q=0.6414; interpretable=True
+A,Cough with sputum (7%),Bocavirus (n=123),0.618,adjusted OR; BH q=0.5401; interpretable=True
+A,Cough with sputum (7%),RSV (n=116),2.25,adjusted OR; BH q=0.02602; interpretable=True
+A,Cough with sputum (7%),Influenza B (n=103),1.702,adjusted OR; BH q=0.295; interpretable=True
+A,Cough with sputum (7%),Adenovirus (n=98),1.216,adjusted OR; BH q=0.7931; interpretable=True
+A,Cough with sputum (7%),hMPV (n=61),1.565,adjusted OR; BH q=0.5401; interpretable=True
+A,Cough with sputum (7%),Enterovirus (n=47),2.152,adjusted OR; BH q=0.2157; interpretable=True
+A,Cough with sputum (7%),Parainfluenza (n=42),0.984,adjusted OR; BH q=0.989; interpretable=False
+A,Diarrhoea (5%),SARS-CoV-2 (n=620),1.033,adjusted OR; BH q=0.9416; interpretable=True
+A,Diarrhoea (5%),Rhinovirus (n=491),1.026,adjusted OR; BH q=0.9416; interpretable=True
+A,Diarrhoea (5%),Influenza A (n=156),0.397,adjusted OR; BH q=0.2579; interpretable=True
+A,Diarrhoea (5%),Bocavirus (n=123),1.101,adjusted OR; BH q=0.8975; interpretable=True
+A,Diarrhoea (5%),RSV (n=116),0.677,adjusted OR; BH q=0.6414; interpretable=True
+A,Diarrhoea (5%),Influenza B (n=103),0.391,adjusted OR; BH q=0.3763; interpretable=False
+A,Diarrhoea (5%),Adenovirus (n=98),1.204,adjusted OR; BH q=0.7931; interpretable=True
+A,Diarrhoea (5%),hMPV (n=61),0.915,adjusted OR; BH q=0.9416; interpretable=True
+A,Diarrhoea (5%),Enterovirus (n=47),1.362,adjusted OR; BH q=0.7806; interpretable=True
+A,Diarrhoea (5%),Parainfluenza (n=42),1.353,adjusted OR; BH q=0.7806; interpretable=True
+A,Shortness of breath (5%),SARS-CoV-2 (n=620),1.211,adjusted OR; BH q=0.5325; interpretable=True
+A,Shortness of breath (5%),Rhinovirus (n=491),1.725,adjusted OR; BH q=0.02354; interpretable=True
+A,Shortness of breath (5%),Influenza A (n=156),1.262,adjusted OR; BH q=0.6949; interpretable=True
+A,Shortness of breath (5%),Bocavirus (n=123),1.604,adjusted OR; BH q=0.451; interpretable=True
+A,Shortness of breath (5%),RSV (n=116),2.993,adjusted OR; BH q=0.00145; interpretable=True
+A,Shortness of breath (5%),Influenza B (n=103),0.503,adjusted OR; BH q=0.5325; interpretable=False
+A,Shortness of breath (5%),Adenovirus (n=98),2.086,adjusted OR; BH q=0.1659; interpretable=True
+A,Shortness of breath (5%),hMPV (n=61),1.672,adjusted OR; BH q=0.5325; interpretable=True
+A,Shortness of breath (5%),Enterovirus (n=47),1.53,adjusted OR; BH q=0.6414; interpretable=True
+A,Shortness of breath (5%),Parainfluenza (n=42),1.307,adjusted OR; BH q=0.8148; interpretable=False

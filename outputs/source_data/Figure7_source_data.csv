@@ -1,0 +1,10 @@
+panel,series,x,y,ci_low,ci_high,n_positive,n_total,note
+A,Two or more viruses,0–4,5.326,3.936,7.172,40,751,
+A,Two or more viruses,5–14,2.516,1.445,4.345,12,477,
+A,Two or more viruses,15–24,2.005,1.47,2.729,39,1945,
+A,Two or more viruses,25–44,0.98,0.699,1.373,33,3368,
+A,Two or more viruses,45+,1.078,0.547,2.113,8,742,
+A,Holm-adjusted pairwise Fisher,0–4 vs 15–24,,,,,,**
+A,Holm-adjusted pairwise Fisher,0–4 vs 25–44,,,,,,**
+A,Holm-adjusted pairwise Fisher,15–24 vs 25–44,,,,,,*
+A,Holm-adjusted pairwise Fisher,0–4 vs 45+,,,,,,**

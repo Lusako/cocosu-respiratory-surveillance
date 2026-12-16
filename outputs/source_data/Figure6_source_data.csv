@@ -1,0 +1,56 @@
+panel,series,x,y,note
+A,SARS-CoV-2,SARS-CoV-2,620.0,total detections (diagonal)
+A,SARS-CoV-2 + Rhinovirus,observed / expected,23.0,expected=41.79; ratio (0.5 continuity)=0.556; BH q<0.05=True
+A,SARS-CoV-2 + Influenza A,observed / expected,3.0,expected=13.28; ratio (0.5 continuity)=0.254; BH q<0.05=True
+A,SARS-CoV-2 + Bocavirus,observed / expected,20.0,expected=10.47; ratio (0.5 continuity)=1.869; BH q<0.05=False
+A,SARS-CoV-2 + RSV,observed / expected,12.0,expected=9.87; ratio (0.5 continuity)=1.205; BH q<0.05=False
+A,SARS-CoV-2 + Influenza B,observed / expected,3.0,expected=8.77; ratio (0.5 continuity)=0.378; BH q<0.05=False
+A,SARS-CoV-2 + Adenovirus,observed / expected,12.0,expected=8.34; ratio (0.5 continuity)=1.414; BH q<0.05=False
+A,SARS-CoV-2 + hMPV,observed / expected,4.0,expected=5.19; ratio (0.5 continuity)=0.791; BH q<0.05=False
+A,SARS-CoV-2 + Enterovirus,observed / expected,8.0,expected=4.00; ratio (0.5 continuity)=1.889; BH q<0.05=False
+A,SARS-CoV-2 + Parainfluenza,observed / expected,3.0,expected=3.57; ratio (0.5 continuity)=0.859; BH q<0.05=False
+A,Rhinovirus,Rhinovirus,491.0,total detections (diagonal)
+A,Rhinovirus + Influenza A,observed / expected,0.0,expected=10.52; ratio (0.5 continuity)=0.045; BH q<0.05=True
+A,Rhinovirus + Bocavirus,observed / expected,7.0,expected=8.29; ratio (0.5 continuity)=0.853; BH q<0.05=False
+A,Rhinovirus + RSV,observed / expected,4.0,expected=7.82; ratio (0.5 continuity)=0.541; BH q<0.05=False
+A,Rhinovirus + Influenza B,observed / expected,2.0,expected=6.94; ratio (0.5 continuity)=0.336; BH q<0.05=False
+A,Rhinovirus + Adenovirus,observed / expected,7.0,expected=6.61; ratio (0.5 continuity)=1.055; BH q<0.05=False
+A,Rhinovirus + hMPV,observed / expected,5.0,expected=4.11; ratio (0.5 continuity)=1.193; BH q<0.05=False
+A,Rhinovirus + Enterovirus,observed / expected,5.0,expected=3.17; ratio (0.5 continuity)=1.499; BH q<0.05=False
+A,Rhinovirus + Parainfluenza,observed / expected,2.0,expected=2.83; ratio (0.5 continuity)=0.750; BH q<0.05=False
+A,Influenza A,Influenza A,156.0,total detections (diagonal)
+A,Influenza A + Bocavirus,observed / expected,2.0,expected=2.63; ratio (0.5 continuity)=0.798; BH q<0.05=False
+A,Influenza A + RSV,observed / expected,1.0,expected=2.48; ratio (0.5 continuity)=0.503; BH q<0.05=False
+A,Influenza A + Influenza B,observed / expected,0.0,expected=2.21; ratio (0.5 continuity)=0.185; BH q<0.05=False
+A,Influenza A + Adenovirus,observed / expected,0.0,expected=2.10; ratio (0.5 continuity)=0.192; BH q<0.05=False
+A,Influenza A + hMPV,observed / expected,1.0,expected=1.31; ratio (0.5 continuity)=0.830; BH q<0.05=False
+A,Influenza A + Enterovirus,observed / expected,0.0,expected=1.01; ratio (0.5 continuity)=0.332; BH q<0.05=False
+A,Influenza A + Parainfluenza,observed / expected,0.0,expected=0.90; ratio (0.5 continuity)=0.357; BH q<0.05=False
+A,Bocavirus,Bocavirus,123.0,total detections (diagonal)
+A,Bocavirus + RSV,observed / expected,1.0,expected=1.96; ratio (0.5 continuity)=0.610; BH q<0.05=False
+A,Bocavirus + Influenza B,observed / expected,2.0,expected=1.74; ratio (0.5 continuity)=1.116; BH q<0.05=False
+A,Bocavirus + Adenovirus,observed / expected,4.0,expected=1.65; ratio (0.5 continuity)=2.088; BH q<0.05=False
+A,Bocavirus + hMPV,observed / expected,0.0,expected=1.03; ratio (0.5 continuity)=0.327; BH q<0.05=False
+A,Bocavirus + Enterovirus,observed / expected,1.0,expected=0.79; ratio (0.5 continuity)=1.160; BH q<0.05=False
+A,Bocavirus + Parainfluenza,observed / expected,1.0,expected=0.71; ratio (0.5 continuity)=1.240; BH q<0.05=False
+A,RSV,RSV,116.0,total detections (diagonal)
+A,RSV + Influenza B,observed / expected,0.0,expected=1.64; ratio (0.5 continuity)=0.234; BH q<0.05=False
+A,RSV + Adenovirus,observed / expected,1.0,expected=1.56; ratio (0.5 continuity)=0.728; BH q<0.05=False
+A,RSV + hMPV,observed / expected,0.0,expected=0.97; ratio (0.5 continuity)=0.340; BH q<0.05=False
+A,RSV + Enterovirus,observed / expected,0.0,expected=0.75; ratio (0.5 continuity)=0.400; BH q<0.05=False
+A,RSV + Parainfluenza,observed / expected,0.0,expected=0.67; ratio (0.5 continuity)=0.428; BH q<0.05=False
+A,Influenza B,Influenza B,103.0,total detections (diagonal)
+A,Influenza B + Adenovirus,observed / expected,1.0,expected=1.39; ratio (0.5 continuity)=0.795; BH q<0.05=False
+A,Influenza B + hMPV,observed / expected,0.0,expected=0.86; ratio (0.5 continuity)=0.367; BH q<0.05=False
+A,Influenza B + Enterovirus,observed / expected,0.0,expected=0.66; ratio (0.5 continuity)=0.429; BH q<0.05=False
+A,Influenza B + Parainfluenza,observed / expected,0.0,expected=0.59; ratio (0.5 continuity)=0.457; BH q<0.05=False
+A,Adenovirus,Adenovirus,98.0,total detections (diagonal)
+A,Adenovirus + hMPV,observed / expected,1.0,expected=0.82; ratio (0.5 continuity)=1.136; BH q<0.05=False
+A,Adenovirus + Enterovirus,observed / expected,2.0,expected=0.63; ratio (0.5 continuity)=2.208; BH q<0.05=False
+A,Adenovirus + Parainfluenza,observed / expected,2.0,expected=0.57; ratio (0.5 continuity)=2.347; BH q<0.05=False
+A,hMPV,hMPV,61.0,total detections (diagonal)
+A,hMPV + Enterovirus,observed / expected,0.0,expected=0.39; ratio (0.5 continuity)=0.560; BH q<0.05=False
+A,hMPV + Parainfluenza,observed / expected,2.0,expected=0.35; ratio (0.5 continuity)=2.935; BH q<0.05=False
+A,Enterovirus,Enterovirus,47.0,total detections (diagonal)
+A,Enterovirus + Parainfluenza,observed / expected,0.0,expected=0.27; ratio (0.5 continuity)=0.649; BH q<0.05=False
+A,Parainfluenza,Parainfluenza,42.0,total detections (diagonal)

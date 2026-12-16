@@ -1,0 +1,31 @@
+panel,series,x,y,ci_low,ci_high,n_positive,n_total
+A,SARS-CoV-2,All participants,8.512,7.893,9.175,620,7284
+B,SARS-CoV-2,non-ARI,8.47,7.416,9.659,201,2373
+B,SARS-CoV-2,ARI,8.198,7.288,9.21,257,3135
+A,Rhinovirus,All participants,6.741,6.188,7.34,491,7284
+B,Rhinovirus,non-ARI,4.425,3.668,5.328,105,2373
+B,Rhinovirus,ARI,8.708,7.771,9.746,273,3135
+A,Influenza A,All participants,2.142,1.834,2.5,156,7284
+B,Influenza A,non-ARI,0.674,0.415,1.092,16,2373
+B,Influenza A,ARI,2.775,2.255,3.41,87,3135
+A,Bocavirus,All participants,1.689,1.417,2.011,123,7284
+B,Bocavirus,non-ARI,1.601,1.169,2.19,38,2373
+B,Bocavirus,ARI,1.914,1.49,2.456,60,3135
+A,RSV,All participants,1.593,1.33,1.907,116,7284
+B,RSV,non-ARI,0.969,0.647,1.45,23,2373
+B,RSV,ARI,2.297,1.828,2.882,72,3135
+A,Influenza B,All participants,1.414,1.167,1.712,103,7284
+B,Influenza B,non-ARI,0.801,0.513,1.247,19,2373
+B,Influenza B,ARI,1.722,1.323,2.241,54,3135
+A,Adenovirus,All participants,1.345,1.105,1.637,98,7284
+B,Adenovirus,non-ARI,1.18,0.818,1.7,28,2373
+B,Adenovirus,ARI,1.276,0.938,1.733,40,3135
+A,hMPV,All participants,0.837,0.653,1.074,61,7284
+B,hMPV,non-ARI,0.506,0.29,0.882,12,2373
+B,hMPV,ARI,1.18,0.857,1.622,37,3135
+A,Enterovirus,All participants,0.645,0.486,0.857,47,7284
+B,Enterovirus,non-ARI,0.464,0.259,0.828,11,2373
+B,Enterovirus,ARI,0.893,0.619,1.288,28,3135
+A,Parainfluenza,All participants,0.577,0.427,0.778,42,7284
+B,Parainfluenza,non-ARI,0.337,0.171,0.664,8,2373
+B,Parainfluenza,ARI,0.797,0.541,1.175,25,3135
